@@ -1,0 +1,90 @@
+step 2
+Maximum input magnitude = 2.605922
+Input integer word length I_x = 3 bits
+    Input_Word_Length_bits    SQNR_dB
+    ______________________    _______
+
+               3              12.151 
+               4              18.793 
+               5              24.222 
+               6              30.055 
+               7              36.223 
+               8              42.219 
+               9              48.102 
+              10              54.335 
+              11              60.313 
+              12              66.236 
+              13              72.323 
+              14              78.498 
+              15              84.447 
+              16              90.428 
+              17              96.384 
+              18              102.32 
+              19              108.69 
+              20              114.48 
+              21              120.68 
+              22              126.48 
+              23              132.58 
+              24              138.59
+
+step 3
+Selected input fixed-point format: W_x = 16, I_x = 3, F_x = 13
+Maximum coefficient magnitude = 0.403116
+Coefficient integer word length I_c = 1 bits
+    Coefficient_Word_Length_bits    SQNR_dB
+    ____________________________    _______
+
+                  1                      0 
+                  2                 5.5835 
+                  3                 11.314 
+                  4                 19.786 
+                  5                 18.061 
+                  6                 28.655 
+                  7                 32.141 
+                  8                 35.678 
+                  9                 42.657 
+                 10                 52.253 
+                 11                 60.958 
+                 12                 60.652 
+                 13                 70.894 
+                 14                 73.311 
+                 15                  77.37 
+                 16                 85.737 
+                 17                 88.127 
+                 18                 89.895 
+                 19                  90.29 
+                 20                 90.377 
+                 21                 90.419 
+                 22                 90.422 
+                 23                  90.43 
+                 24                 90.427
+
+step 4
+Selected input fixed-point format: W_x = 16, I_x = 3, F_x = 13
+Selected coefficient fixed-point format: W_c = 18, I_c = 1, F_c = 17
+Maximum MAC magnitude = 1.781362
+MAC integer word length I_mac = 2 bits
+    MAC_Word_Length_bits    SQNR_dB
+    ____________________    _______
+
+              4             11.242 
+              5             16.631 
+              6             20.562 
+              7             25.393 
+              8             31.541 
+              9             37.313 
+             10             43.193 
+             11             49.082 
+             12             54.999 
+             13               61.1 
+             14             67.178 
+             15             73.014 
+             16             78.795 
+             17             84.003 
+             18             87.485 
+             19             89.201 
+             20             89.647 
+             21             89.863 
+             22             89.874 
+             23             89.894 
+             24             89.894
